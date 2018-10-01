@@ -1,6 +1,6 @@
 # Dependencies
 
-The following file describes the inter-dependencies among various files in the file system. Only the files which have some other file as one of its dependency are mentioned. Rest of the files have simple pythonic dependencies. 
+The following describes the inter-dependencies among various files in the file system. Only the files which have some other file as one of its dependency are mentioned. Rest of the files have simple pythonic dependencies. 
 
 ## `utils`
 * `utils/gym_torcs.py`
