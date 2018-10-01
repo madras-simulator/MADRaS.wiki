@@ -1,4 +1,4 @@
-# Project tree
+# Directory Tree
 
 .
  * [controllers](./controllers)
