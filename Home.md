@@ -8,7 +8,7 @@ TORCS consists built-in AI cars and [scr_server](https://www.cs.bgu.ac.il/~yakob
 Details of scr_Server can be found [here](https://www.cs.bgu.ac.il/~yakobis/files/patch_manual.pdf). 
 
 ## Class diagram 
-
+![class_dig](https://drive.google.com/file/d/1YY4t6mcp37Iv1RW8smlKfRyZcQWSxd5C/view?usp=sharing)
 ## Major Features
 1. MADRaS provides two type of controllers for the server cars: **Behavior Reflex controller** and **PID controller**. 
 
