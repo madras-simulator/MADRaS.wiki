@@ -7,3 +7,5 @@ Write what changes you have done and why you have done so. "What" will include t
 Last, Include gifs showing the working of the expected feature.
 
 ### Coding Guidelines 
+
+Please follow PEP8 guidelines. In case of confusion, please have a look at [this](https://paper.dropbox.com/doc/Coding-Guidelines--AQCxVi0ckQie7QDObpYjuw5_AQ-pYbt5ZONg9e5PfuyjVr6w) doc. and the comments in the doc.
