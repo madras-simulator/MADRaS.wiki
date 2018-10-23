@@ -20,7 +20,7 @@ Examples of usage of the two controllers are in the folder named example_control
 
 2. **Traffic Simulation:** Various agents have been derived from snakeoil’s drive function. (Constant velocity, randomly braking, lane changing). These traffic agents can be used to create dense traffic scenes, an example of the same is illustrated in example_usage.py 
 
-##Installation
+## Installation
 ### Installation prerequisities 
 
 - Download [torcs-1.3.6](https://sourceforge.net/projects/torcs/files/all-in-one/1.3.6/torcs-1.3.6.tar.bz2/download), [plib-1.8.5](http://plib.sourceforge.net/download.html)
