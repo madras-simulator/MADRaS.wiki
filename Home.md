@@ -12,11 +12,11 @@ Details of scr_Server can be found [here](https://www.cs.bgu.ac.il/~yakobis/file
 ## Major Features
 1. MADRaS provides two type of controllers for the server cars: **Behavior Reflex controller** and **PID controller**. 
 
-       Behavior  Reflex maps the sensor values directly to the actions(steer, acceleration and brake), in an end-to-end fashion. 
+ Behavior  Reflex maps the sensor values directly to the actions(steer, acceleration and brake), in an end-to-end fashion. 
 
-       PID controller on the other hand outputs higher level decision variables : The Lane to stay in and the target velocity of the vehicle.
+ PID controller on the other hand outputs higher level decision variables : The Lane to stay in and the target velocity of the vehicle.
 
-       Examples of usage of the two controllers are in the folder named example_ccontrollers.
+Examples of usage of the two controllers are in the folder named example_controllers.
 
 2. **Traffic Simulation:** Various agents have been derived from snakeoil’s drive function. (Constant velocity, randomly braking, lane changing). These traffic agents can be used to create dense traffic scenes, an example of the same is illustrated in example_usage.py 
 
