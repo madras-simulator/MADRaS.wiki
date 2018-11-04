@@ -8,8 +8,8 @@ The following describes the inter-dependencies among various files in the file s
    * utils/snakeoil3_gym.py
    * utils/madras_datatypes.py
 ```
-
-* `utils/gym_madras.py`
+## `envs`
+* `envs/gym_madras.py`
 ```
   * utils/snakeoil3_gym.py
   * utils/gym_torcs.py
