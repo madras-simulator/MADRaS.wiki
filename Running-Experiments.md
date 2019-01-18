@@ -15,6 +15,8 @@ for i in range(num_episodes):
 ```
 
 ## Training with openai/baselines
+Download openai [baselines](https://github.com/openai/baselines).
+
 Some slight changes are required before we can start to train.
 - Add two lines in `baselines/run.py`.
 ```python
@@ -25,9 +27,16 @@ _game_envs['madras'] = {'Madras-v0'} #line 52
 ```shell
 python -m baselines.run --alg=algo --env='Madras-v0' #for single thread
 mpirun -np 4 python -m baselines.run --alg=algo --env='Madras-v0' #for multi threaded(in this case 4)
+Similarly other experiments can be run by following the instructions as specified in the [readme.md](https://github.com/openai/baselines/blob/master/README.md) of baselines.  
 ```
 
 ## Training with `rll/rllab`
+Install [rllab](https://rllab.readthedocs.io/en/latest/user/installation.html)
+
+For registering MADRaS with rllab add the line in the following [file](https://github.com/rll/rllab/blob/master/rllab/envs/gym_env.py)
+```python 
+import MADRaS
+```
 We show the example of TRPO here.
 ```python
 from rllab.algos.trpo import TRPO
