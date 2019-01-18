@@ -15,7 +15,7 @@ for i in range(num_episodes):
 ```
 
 ## Training with openai/baselines
-Download openai [baselines](https://github.com/openai/baselines).
+Install openai [baselines](https://github.com/openai/baselines#installation).
 
 Some slight changes are required before we can start to train.
 - Add two lines in `baselines/run.py`.
